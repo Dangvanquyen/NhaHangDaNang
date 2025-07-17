@@ -10,6 +10,7 @@ const Header = () => {
     { name: "Thực đơn", href: "#menu" },
     { name: "Giới thiệu", href: "#about" },
     { name: "Liên hệ", href: "#contact" },
+    { name: "Admin", href: "/admin" },
   ];
 
   return (
