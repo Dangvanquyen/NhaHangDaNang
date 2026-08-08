@@ -1,6 +1,6 @@
-﻿# Nhà Hàng Sài Gòn
+﻿# Nhà Hàng Da Nang
 
-Một trang web giới thiệu nhà hàng Việt Nam "Nhà Hàng Sài Gòn" với thiết kế hiện đại và trải nghiệm người dùng thân thiện.
+Một trang web giới thiệu nhà hàng Việt Nam "Nhà Hàng Da Nang" với thiết kế hiện đại và trải nghiệm người dùng thân thiện.
 
 ## Giới thiệu dự án
 
@@ -33,11 +33,6 @@ Mở trình duyệt và truy cập `http://localhost:8080`.
 - `src/components/*`: các component giao diện
 - `vite.config.ts`: cấu hình Vite
 
-## Những thay đổi đã thực hiện
-
-- Đã xóa phần `Admin` khỏi menu và router
-- Đã xóa thanh trên cùng khỏi header
-- Đã loại bỏ tất cả tham chiếu đến `lovable` khỏi cấu hình và metadata
 
 ## Build và triển khai
 
