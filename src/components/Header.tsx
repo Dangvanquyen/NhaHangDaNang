@@ -1,16 +1,18 @@
 import { useState } from "react";
-import { Menu, X, Phone, MapPin } from "lucide-react";
+import { Menu, X, Phone, MapPin, Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useTheme } from "next-themes";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { theme, setTheme, resolvedTheme } = useTheme();
+  const currentTheme = resolvedTheme || theme || "light";
 
   const menuItems = [
     { name: "Trang chủ", href: "#home" },
     { name: "Thực đơn", href: "#menu" },
     { name: "Giới thiệu", href: "#about" },
     { name: "Liên hệ", href: "#contact" },
-    { name: "Admin", href: "/admin" },
   ];
 
   return (
@@ -21,23 +23,33 @@ const Header = () => {
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
               <Phone className="h-4 w-4" />
-              <span>0123 456 789</span>
+              <span>0889 710 293</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="h-4 w-4" />
-              <span>123 Nguyễn Huệ, Quận 1, TP.HCM</span>
+              <span>Tam Anh, Da Nang, Việt Nam</span>
             </div>
           </div>
-          <Button size="sm" className="bg-gradient-hero text-primary-foreground hover:opacity-90">
-            Đặt bàn ngay
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              className="text-foreground hover:bg-muted/80"
+              onClick={() => setTheme(currentTheme === "dark" ? "light" : "dark")}
+            >
+              {currentTheme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </Button>
+            <Button size="sm" className="bg-gradient-hero text-primary-foreground hover:opacity-90">
+              Đặt bàn ngay
+            </Button>
+          </div>
         </div>
 
         {/* Main header */}
         <div className="flex justify-between items-center py-4">
           <div className="text-2xl font-bold text-primary">
             <span className="bg-gradient-hero bg-clip-text text-transparent">
-              Nhà Hàng Sài Gòn
+              Nhà Hàng Đà Nẵng
             </span>
           </div>
 
@@ -77,9 +89,18 @@ const Header = () => {
                   {item.name}
                 </a>
               ))}
-              <Button className="bg-gradient-hero text-primary-foreground hover:opacity-90 mt-2">
-                Đặt bàn ngay
-              </Button>
+              <div className="flex gap-2 mt-2">
+                <Button
+                  variant="outline"
+                  className="text-foreground hover:bg-muted/80"
+                  onClick={() => setTheme(currentTheme === "dark" ? "light" : "dark")}
+                >
+                  {currentTheme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+                </Button>
+                <Button className="bg-gradient-hero text-primary-foreground hover:opacity-90">
+                  Đặt bàn ngay
+                </Button>
+              </div>
             </nav>
           </div>
         )}

@@ -9,13 +9,13 @@ const Contact = () => {
     {
       icon: MapPin,
       title: "Địa chỉ",
-      content: "123 Nguyễn Huệ, Quận 1, TP.HCM",
+      content: "Tam anh, Da Nang, Quang Nam, Vietnam",
       subContent: "Ngay trung tâm thành phố"
     },
     {
       icon: Phone,
       title: "Điện thoại",
-      content: "0123 456 789",
+      content: "0889 710 293",
       subContent: "Hotline đặt bàn 24/7"
     },
     {
@@ -27,7 +27,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      content: "info@nhahangaigon.com",
+      content: "info@nhahangDanang.com",
       subContent: "Gửi phản hồi cho chúng tôi"
     }
   ];

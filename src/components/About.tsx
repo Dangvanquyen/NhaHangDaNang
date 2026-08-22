@@ -43,7 +43,7 @@ const About = () => {
 
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                Nhà hàng Sài Gòn được thành lập từ năm 1998 với sứ mệnh mang đến 
+                Nhà hàng Đà Nẵng được thành lập từ năm 1998 với sứ mệnh mang đến 
                 cho thực khách những trải nghiệm ẩm thực Việt Nam đích thực nhất. 
                 Chúng tôi tự hào về những công thức nấu ăn gia truyền được 
                 truyền qua nhiều thế hệ.

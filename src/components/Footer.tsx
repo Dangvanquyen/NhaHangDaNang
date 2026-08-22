@@ -8,7 +8,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-1">
             <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-warm-gold to-rich-red bg-clip-text text-transparent">
-              Nhà Hàng Sài Gòn
+              Nhà Hàng Đà Nẵng
             </h3>
             <p className="text-cream/80 mb-6 leading-relaxed">
               Mang đến cho bạn những trải nghiệm ẩm thực Việt Nam đích thực 
@@ -42,15 +42,15 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-warm-gold mt-0.5 flex-shrink-0" />
-                <span className="text-cream/80">123 Nguyễn Huệ, Quận 1, TP.HCM</span>
+                <span className="text-cream/80">Tam Anh, Da Nang, Việt Nam</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-warm-gold flex-shrink-0" />
-                <span className="text-cream/80">0123 456 789</span>
+                <span className="text-cream/80">0889 710 293</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-warm-gold flex-shrink-0" />
-                <span className="text-cream/80">info@nhahangaigon.com</span>
+                <span className="text-cream/80">info@nhahangDaNang.com</span>
               </li>
               <li className="flex items-start gap-3">
                 <Clock className="h-5 w-5 text-warm-gold mt-0.5 flex-shrink-0" />
@@ -81,7 +81,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-cream/20 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-cream/60 text-center md:text-left">
-            © 2024 Nhà Hàng Sài Gòn. All rights reserved.
+            © 2024 Nhà Hàng Đà Nẵng. All rights reserved.
           </p>
           <p className="text-cream/60 flex items-center gap-2">
             Made with <Heart className="h-4 w-4 text-rich-red fill-current" /> in Vietnam
